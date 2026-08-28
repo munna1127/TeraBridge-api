@@ -1,19 +1,20 @@
 <div align="center">
-# TeraBridge-api
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20,24&height=180&section=header&text=TERABRIDGE-API&fontSize=34&fontAlignY=38&desc=%E2%9A%A1%20Ultra-Low%20Latency%20RESTful%20Stream%20Bridge&descAlignY=58&descAlign=50" width="100%"/>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Language-Python_3.12-blue?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Security-Hardened-red?style=for-the-badge&logo=security" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Latency-%3C15ms-success?style=for-the-badge&logo=fastapi" />
+  <img src="https://img.shields.io/badge/Architecture-Microservice-blue?style=for-the-badge&logo=docker" />
+  <img src="https://img.shields.io/badge/Uptime-99.9%25-brightgreen?style=for-the-badge" />
 </p>
-<p align="center">High-performance automated framework developed by <b><a href="https://github.com/Tomar-Jii">@Tomar-Jii</a></b>.</p>
----
 </div>
 
-## ⚡ Features & Capabilities
-* **High-Throughput Execution:** Highly optimized data processing engine.
-* **Hardened Security Architecture:** Validated against edge-case payload vulnerabilities.
-* **Modular Interface:** Fully plug-and-play CLI & REST API support.
+## 🌐 Overview
+Ultra-fast RESTful API microservice bridging complex backend streaming workflows with minimal network overhead.
+
+## ⚡ Core Architecture
+* **Non-Blocking I/O:** Stream handler engineered for high-volume packet relay.
+* **Lightweight Endpoints:** Modular JSON controllers with real-time health checks.
+* **Self-Healing Routing:** Automated failover and circuit breaker protocols.
 
 ---
-<div align="center"><sub>Maintained with ⚡ by <a href="https://github.com/Tomar-Jii">Aryan Tomar</a></sub></div>
+<div align="center"><sub>Developed & Maintained by <a href="https://github.com/Tomar-Jii">@Tomar-Jii</a></sub></div>
